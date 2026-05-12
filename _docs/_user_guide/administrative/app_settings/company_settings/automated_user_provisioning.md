@@ -12,10 +12,6 @@ alias: /scim/automated_user_provisioning/
 
 > Use SCIM provisioning to automatically create and manage Braze users through API. This article walks you through what information to provide, how to generate your SCIM token, and where to find your SCIM API endpoint.
 
-{% alert important %}
-SCIM provisioning is currently in early access. Contact your Braze account manager if you're interested in participating in the early access.
-{% endalert %}
-
 ## Accessing SCIM provisioning settings
 
 1. In the Braze dashboard, go to **Settings** > **Admin Settings** > **SCIM Provisioning** and add an identity provider.
